@@ -1,4 +1,4 @@
-function getMessage() {
+function getMessage() {
     return "Welcome to DevOps CI!";
 }
 
