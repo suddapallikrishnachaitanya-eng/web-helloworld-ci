@@ -1,5 +1,5 @@
-Paste the following YAML code:
-name: Web CI and Security Pipeline
+
+name: Web CI and Security Pipeline
 
 on:
   push:
